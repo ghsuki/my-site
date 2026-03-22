@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TruVs Inc. — Process Intelligence and Process Mining for digital transformation. Healthcare, Government, Legal, Hi-Tech." />
+  <title>TruVs Inc. — Process Intelligence & Digital Transformation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo" aria-label="TruVs Inc. — home">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 46" role="img" aria-hidden="true">
+        <text y="36"
+              font-family="'Playfair Display', Georgia, serif"
+              font-size="42"
+              font-weight="400"
+              letter-spacing="0.12em">
+          <tspan x="0" fill="currentColor">TRU</tspan><tspan fill="#B8975A">V</tspan><tspan fill="currentColor">S</tspan>
+        </text>
+        <line x1="0" y1="43" x2="184" y2="43" stroke="#B8975A" stroke-width="0.75" opacity="0.55"/>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why TruVs</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-outline nav-cta" style="padding:0.55rem 1.25rem;font-size:0.72rem;">Get in touch</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Navigation">
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#why" class="mobile-link">Why TruVs</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ─── HERO ─── -->
+    <section class="hero" id="hero">
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Process Intelligence · Digital Transformation</p>
+
+        <h1>
+          Your processes are costing you<br>
+          <em>more than your systems show.</em>
+        </h1>
+
+        <p class="hero-sub">
+          TruVs uses Process Mining to find where your operations are losing time, money, and compliance — then builds the AWS-powered solutions to close the gap. Evidence first, always.
+        </p>
+
+        <div class="hero-actions">
+          <!-- TODO: Replace href="#" with your Calendly link, e.g. https://calendly.com/sukanta-truvs/30min -->
+          <a href="#" class="btn btn-primary">
+            Book a 30-min call
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">Or send a message</a>
+        </div>
+
+        <div class="hero-industries">
+          <p class="hero-industries-label">Primary sectors</p>
+          <div class="hero-industries-list">
+            <span>Healthcare</span>
+            <span>Government</span>
+            <span>Legal</span>
+            <span>Hi-Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Process flow SVG — references Process Mining directly -->
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="process-svg" viewBox="0 0 360 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0.5 L0,5.5 L5.5,3 z" fill="rgba(255,255,255,0.12)"/>
+            </marker>
+            <marker id="arr-gold" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0.5 L0,5.5 L5.5,3 z" fill="#B8975A"/>
+            </marker>
+          </defs>
+
+          <!-- Main flow lines -->
+          <line x1="75" y1="80" x2="148" y2="80" stroke="rgba(255,255,255,0.1)" stroke-width="1" marker-end="url(#arr)"/>
+          <line x1="192" y1="80" x2="265" y2="80" stroke="rgba(255,255,255,0.1)" stroke-width="1" marker-end="url(#arr)"/>
+          <!-- APPROVE down to CLOSE -->
+          <line x1="285" y1="102" x2="285" y2="176" stroke="rgba(255,255,255,0.1)" stroke-width="1" marker-end="url(#arr)"/>
+          <!-- APPROVE to REWORK (dashed, rework trigger) -->
+          <line x1="268" y1="92" x2="192" y2="183" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+          <!-- REWORK back to REVIEW (gold — the bottleneck loop) -->
+          <path d="M 155 192 C 110 168 108 112 148 90" stroke="#B8975A" stroke-width="1.5" fill="none" marker-end="url(#arr-gold)" opacity="0.65"/>
+
+          <!-- Node A: INTAKE (55,80) r=20 -->
+          <circle cx="55" cy="80" r="20" stroke="rgba(255,255,255,0.08)" stroke-width="1" fill="rgba(255,255,255,0.025)"/>
+          <text x="55" y="84" text-anchor="middle" font-size="6.5" fill="rgba(255,255,255,0.18)" font-family="Outfit,sans-serif" letter-spacing="0.08em">INTAKE</text>
+
+          <!-- Node B: REVIEW (170,80) r=20 -->
+          <circle cx="170" cy="80" r="20" stroke="rgba(255,255,255,0.08)" stroke-width="1" fill="rgba(255,255,255,0.025)"/>
+          <text x="170" y="84" text-anchor="middle" font-size="6.5" fill="rgba(255,255,255,0.18)" font-family="Outfit,sans-serif" letter-spacing="0.08em">REVIEW</text>
+
+          <!-- Node C: APPROVE (285,80) r=20 -->
+          <circle cx="285" cy="80" r="20" stroke="rgba(255,255,255,0.08)" stroke-width="1" fill="rgba(255,255,255,0.025)"/>
+          <text x="285" y="84" text-anchor="middle" font-size="6.5" fill="rgba(255,255,255,0.18)" font-family="Outfit,sans-serif" letter-spacing="0.08em">APPROVE</text>
+
+          <!-- Node D: REWORK (170,200) — gold highlight -->
+          <circle cx="170" cy="200" r="20" stroke="#B8975A" stroke-width="1.5" fill="rgba(184,151,90,0.06)" opacity="0.65"/>
+          <text x="170" y="197" text-anchor="middle" font-size="6.5" fill="#B8975A" font-family="Outfit,sans-serif" letter-spacing="0.08em" opacity="0.7">REWORK</text>
+          <text x="170" y="208" text-anchor="middle" font-size="5.5" fill="#B8975A" font-family="Outfit,sans-serif" opacity="0.4" letter-spacing="0.06em">▲ bottleneck</text>
+
+          <!-- Node E: CLOSE (285,200) r=20 -->
+          <circle cx="285" cy="200" r="20" stroke="rgba(255,255,255,0.08)" stroke-width="1" fill="rgba(255,255,255,0.025)"/>
+          <text x="285" y="204" text-anchor="middle" font-size="6.5" fill="rgba(255,255,255,0.18)" font-family="Outfit,sans-serif" letter-spacing="0.08em">CLOSE</text>
+
+          <!-- Annotation: rework loop label -->
+          <text x="105" y="148" text-anchor="middle" font-size="6" fill="#B8975A" font-family="Outfit,sans-serif" opacity="0.4" letter-spacing="0.06em">rework loop</text>
+
+          <!-- Outer label: Process Mining surfaces this -->
+          <text x="180" y="262" text-anchor="middle" font-size="7" fill="rgba(255,255,255,0.1)" font-family="Outfit,sans-serif" letter-spacing="0.18em" text-transform="uppercase">PROCESS MINING REVEALS WHAT YOUR REPORTS HIDE</text>
+        </svg>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <div class="scroll-track"></div>
+        Scroll
+      </div>
+    </section>
+
+    <!-- ─── SERVICES ─── -->
+    <section class="services" id="services">
+      <div class="services-header">
+        <div>
+          <p class="section-label reveal">What I Do</p>
+          <h2 class="services-heading reveal reveal-d1">Three disciplines.<br>One outcome.</h2>
+        </div>
+        <p class="services-intro reveal reveal-d2">
+          I start with evidence. Every engagement begins with Process Mining — mapping your operations from real event data before any solution is proposed. What follows is transformation that is scoped to what the data confirms, not what I assume.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Card 1 -->
+        <div class="service-card reveal reveal-d1">
+          <div class="service-num" aria-hidden="true">01</div>
+          <h3>Process Intelligence &amp; Mining</h3>
+          <ul class="service-list">
+            <li>Extract process maps from live system data — not interviews or diagrams</li>
+            <li>Pinpoint the bottlenecks, rework loops, and compliance gaps driving hidden cost</li>
+            <li>Deliver a factual baseline your transformation investment can be built on</li>
+          </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card reveal reveal-d2">
+          <div class="service-num" aria-hidden="true">02</div>
+          <h3>Digital Transformation</h3>
+          <ul class="service-list">
+            <li>Every program starts from Process Mining output — scope is justified, not estimated</li>
+            <li>AWS-native architecture: scalable, secure, and enterprise-grade from day one</li>
+            <li>Primary focus: Healthcare, Government, Legal, and Hi-Tech — where process failures carry the highest cost</li>
+          </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card reveal reveal-d3">
+          <div class="service-num" aria-hidden="true">03</div>
+          <h3>AWS Practice</h3>
+          <ul class="service-list">
+            <li>Specialist AWS solutions built to fix specific process failures — not generic cloud templates</li>
+            <li>AWS co-sell partner track — part of the AWS partner ecosystem</li>
+            <li>Available on AWS Marketplace for streamlined procurement and standard commercial terms</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── WHY TRUVS ─── -->
+    <section class="why" id="why">
+      <div class="why-inner">
+
+        <div class="why-left reveal">
+          <div class="why-accent-rule"></div>
+          <blockquote class="why-quote">
+            Most AWS practices<br>start with <strong>the cloud.</strong><br>
+            We start with<br><strong>the process.</strong>
+          </blockquote>
+          <p class="why-quote-attr">— TruVs Inc. practice approach</p>
+        </div>
+
+        <div class="why-right reveal reveal-d1">
+          <p class="section-label">Why TruVs</p>
+          <ul class="why-list">
+
+            <li class="why-item">
+              <span class="why-item-num">01</span>
+              <div>
+                <h4>Evidence before architecture</h4>
+                <p>I use Process Mining to confirm what the problem is before recommending a solution. That protects your budget and shortens delivery timelines — because scope is based on data, not estimates.</p>
+              </div>
+            </li>
+
+            <li class="why-item">
+              <span class="why-item-num">02</span>
+              <div>
+                <h4>Specialist, not generalist</h4>
+                <p>TruVs is a dedicated Process Intelligence practice. I do not offer cloud migration, infrastructure management, or general IT consulting. That focus means faster time-to-insight and less scope drift.</p>
+              </div>
+            </li>
+
+            <li class="why-item">
+              <span class="why-item-num">03</span>
+              <div>
+                <h4>Sector depth, cross-industry reach</h4>
+                <p>Deep experience in Healthcare, Government, Legal, and Hi-Tech — industries where process complexity has direct regulatory and financial consequences. I understand the constraints, not just the technology.</p>
+              </div>
+            </li>
+
+            <li class="why-item">
+              <span class="why-item-num">04</span>
+              <div>
+                <h4>AWS partner ecosystem</h4>
+                <p>Pursuing AWS co-sell partner status. Solutions are available on AWS Marketplace, which simplifies procurement, accelerates contracting, and meets enterprise vendor requirements.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section class="about" id="about">
+      <div class="about-inner">
+
+        <div class="about-identity reveal">
+          <p class="section-label">About</p>
+          <div class="about-name-block">
+            <h3 class="about-name">Sukanta Mahanti</h3>
+            <p class="about-title">
+              Practice Lead, AWS Practice<br>
+              TruVs Inc.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-bio reveal reveal-d1">
+          <p>
+            I started the AWS Practice at TruVs because I saw a gap: organisations were moving to cloud platforms without first understanding the processes they were moving. The result was expensive infrastructure built on top of broken workflows. <strong>Process Mining changes that sequence.</strong>
+          </p>
+          <p>
+            My practice works primarily with organisations in Healthcare, Government, Legal, and Hi-Tech. The approach is consistent: establish the evidence, define the scope, then build. I do not begin design until the process data confirms what needs to change. That discipline reduces delivery risk and keeps transformation programs on budget.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── CTA BANNER ─── -->
+    <section class="cta-section" id="cta">
+      <h2 class="cta-heading reveal">Ready to see what your<br>processes are actually doing?</h2>
+      <p class="cta-sub reveal reveal-d1">I work with enterprise teams in Healthcare, Government, Legal, and Hi-Tech.</p>
+      <div class="reveal reveal-d2" style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+        <!-- TODO: Replace href="#" with your Calendly link -->
+        <a href="#" class="btn btn-primary">
+          Book a 30-min call
+          <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Or send a message</a>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section class="contact" id="contact">
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <p class="section-label">Contact</p>
+          <h2>Let's talk about<br>your processes.</h2>
+          <p>
+            If your operations involve complex processes and real stakes — in Healthcare, Government, Legal, or Hi-Tech — I'd welcome a conversation. No pitch, no obligation.
+          </p>
+          <div class="contact-detail">
+            <span class="contact-detail-label">Email</span>
+            <a href="mailto:sukanto@truvs.com" class="contact-detail-value">sukanto@truvs.com</a>
+          </div>
+        </div>
+
+        <div class="reveal reveal-d1">
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name <span style="color:var(--accent);opacity:0.6">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Your organisation" autocomplete="organization" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email <span style="color:var(--accent);opacity:0.6">*</span></label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Briefly describe your challenge or what you'd like to discuss…"></textarea>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary" id="submitBtn">
+                Send message
+                <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </button>
+            </div>
+
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <p><strong>Your email client should have opened.</strong> If it didn't, email me directly at <a href="mailto:sukanto@truvs.com" style="color:var(--accent)">sukanto@truvs.com</a></p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div>
+      <a href="#hero" class="footer-logo" aria-label="TruVs Inc. — home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 46" height="24" role="img" aria-hidden="true">
+          <text y="36"
+                font-family="'Playfair Display', Georgia, serif"
+                font-size="42"
+                font-weight="400"
+                letter-spacing="0.12em">
+            <tspan x="0" fill="currentColor">TRU</tspan><tspan fill="#B8975A">V</tspan><tspan fill="currentColor">S</tspan>
+          </text>
+          <line x1="0" y1="43" x2="184" y2="43" stroke="#B8975A" stroke-width="0.75" opacity="0.55"/>
+        </svg>
+      </a>
+      <p class="footer-tagline">Process Intelligence. Built for transformation.</p>
+    </div>
+    <div class="footer-right">
+      <a href="mailto:sukanto@truvs.com" class="footer-email">sukanto@truvs.com</a>
+      <p class="footer-copy">&copy; 2025 TruVs Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ─── Nav scroll state
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 48);
+    }, { passive: true });
+
+    // ─── Mobile menu
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+
+    hamburger.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // ─── Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revealObs.observe(el));
+
+    // ─── Contact form
+    const form = document.getElementById('contactForm');
+    const successMsg = document.getElementById('formSuccess');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const nameEl    = document.getElementById('name');
+      const emailEl   = document.getElementById('email');
+      const companyEl = document.getElementById('company');
+      const messageEl = document.getElementById('message');
+
+      // Clear previous errors
+      [nameEl, emailEl].forEach(el => el.classList.remove('error'));
+
+      let valid = true;
+
+      if (!nameEl.value.trim()) {
+        nameEl.classList.add('error');
+        nameEl.focus();
+        valid = false;
+      }
+
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailPattern.test(emailEl.value.trim())) {
+        emailEl.classList.add('error');
+        if (valid) emailEl.focus();
+        valid = false;
+      }
+
+      if (!valid) return;
+
+      // Build mailto and open
+      const name    = nameEl.value.trim();
+      const company = companyEl.value.trim();
+      const email   = emailEl.value.trim();
+      const message = messageEl.value.trim();
+
+      const subject = encodeURIComponent(
+        `Website enquiry${company ? ' — ' + company : ''}: ${name}`
+      );
+      const body = encodeURIComponent(
+        `Name: ${name}\nCompany: ${company || '—'}\nEmail: ${email}\n\nMessage:\n${message || '—'}`
+      );
+
+      window.location.href = `mailto:sukanto@truvs.com?subject=${subject}&body=${body}`;
+
+      // Show success state
+      form.style.display = 'none';
+      successMsg.classList.add('visible');
+    });
+
+    // Remove error state on input
+    document.querySelectorAll('.contact-form input, .contact-form textarea').forEach(el => {
+      el.addEventListener('input', () => el.classList.remove('error'));
+    });
+  </script>
+
+  <!-- ─── CHAT WIDGET ─── -->
+  <div id="chat-widget">
+    <button id="chat-toggle" aria-label="Open chat" aria-expanded="false">
+      <svg id="chat-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.77 9.77 0 01-4-.845L3 20l1.09-3.27C3.4 15.51 3 13.8 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+      </svg>
+      <svg id="chat-icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+      <span id="chat-label">Ask me anything</span>
+    </button>
+
+    <div id="chat-panel" role="dialog" aria-label="Chat with TruVs" hidden>
+      <div id="chat-header">
+        <div id="chat-header-info">
+          <div id="chat-avatar">S</div>
+          <div>
+            <div id="chat-header-name">Sukanta</div>
+            <div id="chat-header-sub">TruVs Inc. · Ask me anything</div>
+          </div>
+        </div>
+        <button id="chat-close-btn" aria-label="Close chat">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div id="chat-messages" aria-live="polite" aria-label="Chat messages"></div>
+
+      <div id="chat-typing" hidden>
+        <span></span><span></span><span></span>
+      </div>
+
+      <form id="chat-form" autocomplete="off">
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Type a message…"
+          autocomplete="off"
+          aria-label="Message"
+          maxlength="500"
+        />
+        <button type="submit" id="chat-send" aria-label="Send message">
+          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <style>
+    /* ── Chat Widget ── */
+    #chat-widget {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 9999;
+      font-family: 'Outfit', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.75rem;
+    }
+
+    #chat-toggle {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: #B8975A;
+      color: #07101C;
+      border: none;
+      border-radius: 2rem;
+      padding: 0.7rem 1.1rem 0.7rem 0.85rem;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(184, 151, 90, 0.35);
+      transition: background 0.18s, transform 0.15s, box-shadow 0.18s;
+      white-space: nowrap;
+    }
+    #chat-toggle:hover {
+      background: #caa968;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(184, 151, 90, 0.45);
+    }
+    #chat-toggle:active { transform: translateY(0); }
+    #chat-label { line-height: 1; }
+
+    #chat-panel {
+      width: 340px;
+      max-height: 480px;
+      background: #0D1B2A;
+      border: 1px solid rgba(184, 151, 90, 0.25);
+      border-radius: 1rem;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.55);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: chatSlideUp 0.22s ease;
+    }
+    @keyframes chatSlideUp {
+      from { opacity: 0; transform: translateY(12px) scale(0.97); }
+      to   { opacity: 1; transform: translateY(0)  scale(1); }
+    }
+
+    #chat-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1rem;
+      background: #07101C;
+      border-bottom: 1px solid rgba(184, 151, 90, 0.18);
+      flex-shrink: 0;
+    }
+    #chat-header-info { display: flex; align-items: center; gap: 0.65rem; }
+    #chat-avatar {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      background: #B8975A;
+      color: #07101C;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    #chat-header-name {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #F5EDD8;
+      line-height: 1.2;
+    }
+    #chat-header-sub {
+      font-size: 0.7rem;
+      color: rgba(245,237,216,0.45);
+      line-height: 1.2;
+      margin-top: 0.1rem;
+    }
+    #chat-close-btn {
+      background: none;
+      border: none;
+      color: rgba(245,237,216,0.5);
+      cursor: pointer;
+      padding: 0.25rem;
+      border-radius: 0.3rem;
+      display: flex; align-items: center;
+      transition: color 0.15s;
+    }
+    #chat-close-btn:hover { color: #F5EDD8; }
+
+    #chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(184,151,90,0.2) transparent;
+    }
+    #chat-messages::-webkit-scrollbar { width: 4px; }
+    #chat-messages::-webkit-scrollbar-thumb { background: rgba(184,151,90,0.25); border-radius: 2px; }
+
+    .chat-msg {
+      max-width: 85%;
+      padding: 0.6rem 0.85rem;
+      border-radius: 0.75rem;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      word-break: break-word;
+    }
+    .chat-msg.user {
+      align-self: flex-end;
+      background: #B8975A;
+      color: #07101C;
+      border-bottom-right-radius: 0.2rem;
+    }
+    .chat-msg.assistant {
+      align-self: flex-start;
+      background: rgba(255,255,255,0.07);
+      color: #F5EDD8;
+      border-bottom-left-radius: 0.2rem;
+    }
+    .chat-msg.error {
+      align-self: flex-start;
+      background: rgba(220,50,50,0.15);
+      color: #ff9999;
+      border-bottom-left-radius: 0.2rem;
+    }
+
+    #chat-typing {
+      padding: 0.5rem 1rem 0.4rem;
+      display: flex;
+      gap: 0.3rem;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    #chat-typing span {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #B8975A;
+      animation: typingDot 1.2s infinite ease-in-out;
+    }
+    #chat-typing span:nth-child(2) { animation-delay: 0.2s; }
+    #chat-typing span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes typingDot {
+      0%, 80%, 100% { opacity: 0.25; transform: scale(0.85); }
+      40% { opacity: 1; transform: scale(1); }
+    }
+
+    #chat-form {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.7rem 0.75rem;
+      border-top: 1px solid rgba(184, 151, 90, 0.15);
+      background: #07101C;
+      flex-shrink: 0;
+    }
+    #chat-input {
+      flex: 1;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(184,151,90,0.2);
+      border-radius: 0.5rem;
+      color: #F5EDD8;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.8rem;
+      padding: 0.55rem 0.75rem;
+      outline: none;
+      transition: border-color 0.15s;
+      min-width: 0;
+    }
+    #chat-input::placeholder { color: rgba(245,237,216,0.3); }
+    #chat-input:focus { border-color: rgba(184,151,90,0.5); }
+    #chat-send {
+      width: 34px; height: 34px;
+      border-radius: 0.5rem;
+      border: none;
+      background: #B8975A;
+      color: #07101C;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.15s, transform 0.12s;
+    }
+    #chat-send:hover { background: #caa968; transform: scale(1.05); }
+    #chat-send:active { transform: scale(0.97); }
+    #chat-send:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
+
+    @media (max-width: 480px) {
+      #chat-widget { bottom: 1rem; right: 1rem; }
+      #chat-panel { width: calc(100vw - 2rem); max-height: 65vh; }
+      #chat-label { display: none; }
+      #chat-toggle { padding: 0.75rem; border-radius: 50%; }
+    }
+  </style>
+
+  <script>
+    (function () {
+      const widget   = document.getElementById('chat-widget');
+      const toggle   = document.getElementById('chat-toggle');
+      const panel    = document.getElementById('chat-panel');
+      const closeBtn = document.getElementById('chat-close-btn');
+      const iconOpen = document.getElementById('chat-icon-open');
+      const iconClose= document.getElementById('chat-icon-close');
+      const label    = document.getElementById('chat-label');
+      const messages = document.getElementById('chat-messages');
+      const typing   = document.getElementById('chat-typing');
+      const form     = document.getElementById('chat-form');
+      const input    = document.getElementById('chat-input');
+      const sendBtn  = document.getElementById('chat-send');
+
+      let history = [];
+      let isOpen  = false;
+      let isBusy  = false;
+      let mode    = 'qa';       // 'qa' | 'intake'
+      let intakeDone = false;   // true once email collected
+
+      function openChat() {
+        isOpen = true;
+        panel.hidden = false;
+        toggle.setAttribute('aria-expanded', 'true');
+        iconOpen.style.display  = 'none';
+        iconClose.style.display = '';
+        label.textContent = 'Close';
+        if (history.length === 0) {
+          addMessage('assistant', "Hi there — I'm Sukanta's assistant. Ask me about TruVs, our services, or how I can help with your process challenges.");
+        }
+        setTimeout(() => input.focus(), 50);
+      }
+
+      function closeChat() {
+        isOpen = false;
+        panel.hidden = true;
+        toggle.setAttribute('aria-expanded', 'false');
+        iconOpen.style.display  = '';
+        iconClose.style.display = 'none';
+        label.textContent = 'Ask me anything';
+      }
+
+      toggle.addEventListener('click', () => isOpen ? closeChat() : openChat());
+      closeBtn.addEventListener('click', closeChat);
+
+      function addMessage(role, text) {
+        const div = document.createElement('div');
+        div.className = 'chat-msg ' + role;
+        div.textContent = text;
+        messages.appendChild(div);
+        messages.scrollTop = messages.scrollHeight;
+        return div;
+      }
+
+      function setTyping(show) {
+        typing.hidden = !show;
+        if (show) messages.scrollTop = messages.scrollHeight;
+      }
+
+      function lockInput() {
+        input.disabled = true;
+        sendBtn.disabled = true;
+        input.placeholder = 'Conversation complete.';
+      }
+
+      async function submitIntake(structured) {
+        try {
+          await fetch('/api/generate-proposal', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ messages: history, structured })
+          });
+        } catch (err) {
+          console.error('generate-proposal error:', err);
+        }
+      }
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const text = input.value.trim();
+        if (!text || isBusy || intakeDone) return;
+
+        isBusy = true;
+        sendBtn.disabled = true;
+        input.disabled = true;
+
+        addMessage('user', text);
+        history.push({ role: 'user', content: text });
+        input.value = '';
+        setTyping(true);
+
+        try {
+          const res = await fetch('/api/chat', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ messages: history, mode })
+          });
+
+          setTyping(false);
+
+          if (!res.ok) {
+            addMessage('error', "Something went wrong. Email sukanto@truvs.com directly.");
+          } else {
+            const data = await res.json();
+            const reply = data.reply || "I'd suggest reaching out directly — sukanto@truvs.com.";
+
+            // Update mode if server switched to intake
+            if (data.mode) mode = data.mode;
+
+            addMessage('assistant', reply);
+            history.push({ role: 'assistant', content: reply });
+
+            // Intake complete — fire proposal submission and lock chat
+            if (data.intakeComplete) {
+              intakeDone = true;
+              await submitIntake(data.structured);
+              lockInput();
+            }
+          }
+        } catch (err) {
+          setTyping(false);
+          addMessage('error', "Couldn't reach the server. Email sukanto@truvs.com directly.");
+        } finally {
+          isBusy = false;
+          if (!intakeDone) {
+            sendBtn.disabled = false;
+            input.disabled = false;
+            input.focus();
+          }
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

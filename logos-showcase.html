@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TruVs Inc. — Logo Options</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #07101C;
+      --bg-alt:   #050D17;
+      --surface:  #0C1928;
+      --accent:   #B8975A;
+      --text:     #DDD9D4;
+      --text-dim: #7A8EA0;
+      --border:   rgba(184,151,90,0.14);
+      --border-s: rgba(184,151,90,0.28);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 300;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── HEADER ─── */
+    .page-header {
+      padding: 3.5rem 5rem 2.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    .page-header p {
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      letter-spacing: 0.06em;
+    }
+
+    /* ─── MAIN GRID ─── */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1px 1fr;
+    }
+
+    .vdivider {
+      background: var(--border);
+    }
+
+    /* ─── LOGO COLUMN ─── */
+    .logo-col {
+      padding: 4rem 5rem;
+    }
+
+    .col-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent);
+      opacity: 0.7;
+      margin-bottom: 2.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .col-label::before {
+      content: '';
+      display: block;
+      width: 20px; height: 1px;
+      background: var(--accent);
+      opacity: 0.7;
+    }
+
+    /* ─── LOGO STAGE ─── */
+    .stage {
+      margin-bottom: 0.6rem;
+      padding: 3rem 3.5rem;
+      display: flex;
+      align-items: center;
+      min-height: 120px;
+    }
+
+    .stage-dark {
+      background: #07101C;
+      color: #DDD9D4;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    .stage-navy {
+      background: #0C1928;
+      color: #DDD9D4;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    .stage-light {
+      background: #F4F1EC;
+      color: #07101C;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+    .stage-white {
+      background: #FFFFFF;
+      color: #07101C;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .stage svg {
+      height: 52px;
+      width: auto;
+    }
+    .stage.v2 svg {
+      height: 60px;
+    }
+
+    .stage-note {
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      opacity: 0.45;
+      margin-bottom: 2rem;
+      padding-left: 1px;
+    }
+
+    /* ─── SPEC SECTION ─── */
+    .spec-section {
+      border-top: 1px solid var(--border);
+      padding: 3.5rem 5rem;
+    }
+
+    .spec-label-row {
+      font-size: 0.65rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      opacity: 0.7;
+      margin-bottom: 2.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .spec-label-row::before {
+      content: '';
+      display: block;
+      width: 20px; height: 1px;
+      background: var(--accent);
+      opacity: 0.7;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 3rem 2rem;
+    }
+
+    .spec-item-label {
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      opacity: 0.55;
+      margin-bottom: 0.45rem;
+    }
+    .spec-item-value {
+      font-size: 0.84rem;
+      color: var(--text);
+      font-weight: 300;
+    }
+
+    .swatch-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .swatch {
+      display: inline-block;
+      width: 11px; height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* ─── USAGE NOTE ─── */
+    .usage-section {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 5rem;
+      background: var(--bg-alt);
+    }
+    .usage-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+    }
+    .usage-heading {
+      font-size: 0.65rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      opacity: 0.5;
+      margin-bottom: 0.65rem;
+    }
+    .usage-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .usage-list li {
+      font-size: 0.82rem;
+      color: var(--text-dim);
+      display: flex;
+      gap: 0.6rem;
+    }
+    .usage-list li::before {
+      content: '—';
+      color: var(--accent);
+      opacity: 0.5;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 900px) {
+      .showcase-grid { grid-template-columns: 1fr; }
+      .vdivider { height: 1px; width: auto; }
+      .logo-col, .page-header, .spec-section, .usage-section { padding-left: 2rem; padding-right: 2rem; }
+      .spec-grid { grid-template-columns: repeat(2, 1fr); }
+      .usage-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <div>
+      <h1>TruVs Inc. — Logo Options</h1>
+      <p style="margin-top:0.35rem;">Two options for review &nbsp;·&nbsp; Each shown on dark and light backgrounds</p>
+    </div>
+    <p style="font-size:0.72rem;color:var(--text-dim);opacity:0.5;letter-spacing:0.06em;">logo-v1.svg &nbsp; logo-v2.svg</p>
+  </header>
+
+  <!-- COMPARISON GRID -->
+  <div class="showcase-grid">
+
+    <!-- ── OPTION 1: Mark + Wordmark ── -->
+    <div class="logo-col">
+      <p class="col-label">Option 1 &nbsp;·&nbsp; Mark + Wordmark</p>
+
+      <!-- Dark navy -->
+      <div class="stage stage-dark">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 48" role="img" aria-label="TruVs Inc.">
+          <line x1="0" y1="30" x2="36" y2="30" stroke="currentColor" stroke-width="1.5" opacity="0.28"/>
+          <line x1="0" y1="18" x2="11" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <line x1="25" y1="18" x2="36" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <circle cx="18" cy="18" r="6" fill="#B8975A"/>
+          <line x1="18" y1="24" x2="18" y2="30" stroke="#B8975A" stroke-width="1" opacity="0.32"/>
+          <text x="51" y="33" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="400" fill="currentColor">TruVs</text>
+          <text x="52" y="44" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="300" letter-spacing="0.2em" fill="currentColor" opacity="0.45">INC.</text>
+        </svg>
+      </div>
+      <p class="stage-note">Deep navy · #07101C</p>
+
+      <!-- Surface navy -->
+      <div class="stage stage-navy">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 48" role="img" aria-label="TruVs Inc.">
+          <line x1="0" y1="30" x2="36" y2="30" stroke="currentColor" stroke-width="1.5" opacity="0.28"/>
+          <line x1="0" y1="18" x2="11" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <line x1="25" y1="18" x2="36" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <circle cx="18" cy="18" r="6" fill="#B8975A"/>
+          <line x1="18" y1="24" x2="18" y2="30" stroke="#B8975A" stroke-width="1" opacity="0.32"/>
+          <text x="51" y="33" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="400" fill="currentColor">TruVs</text>
+          <text x="52" y="44" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="300" letter-spacing="0.2em" fill="currentColor" opacity="0.45">INC.</text>
+        </svg>
+      </div>
+      <p class="stage-note">Surface navy · #0C1928</p>
+
+      <!-- Warm off-white -->
+      <div class="stage stage-light">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 48" style="color:#07101C;" role="img" aria-label="TruVs Inc.">
+          <line x1="0" y1="30" x2="36" y2="30" stroke="currentColor" stroke-width="1.5" opacity="0.28"/>
+          <line x1="0" y1="18" x2="11" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <line x1="25" y1="18" x2="36" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <circle cx="18" cy="18" r="6" fill="#B8975A"/>
+          <line x1="18" y1="24" x2="18" y2="30" stroke="#B8975A" stroke-width="1" opacity="0.32"/>
+          <text x="51" y="33" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="400" fill="currentColor">TruVs</text>
+          <text x="52" y="44" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="300" letter-spacing="0.2em" fill="currentColor" opacity="0.45">INC.</text>
+        </svg>
+      </div>
+      <p class="stage-note">Warm off-white · #F4F1EC</p>
+
+      <!-- Pure white -->
+      <div class="stage stage-white">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 48" style="color:#07101C;" role="img" aria-label="TruVs Inc.">
+          <line x1="0" y1="30" x2="36" y2="30" stroke="currentColor" stroke-width="1.5" opacity="0.28"/>
+          <line x1="0" y1="18" x2="11" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <line x1="25" y1="18" x2="36" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+          <circle cx="18" cy="18" r="6" fill="#B8975A"/>
+          <line x1="18" y1="24" x2="18" y2="30" stroke="#B8975A" stroke-width="1" opacity="0.32"/>
+          <text x="51" y="33" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="400" fill="currentColor">TruVs</text>
+          <text x="52" y="44" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="300" letter-spacing="0.2em" fill="currentColor" opacity="0.45">INC.</text>
+        </svg>
+      </div>
+      <p class="stage-note">White · #FFFFFF</p>
+    </div>
+
+    <div class="vdivider"></div>
+
+    <!-- ── OPTION 2: Typographic ── -->
+    <div class="logo-col">
+      <p class="col-label">Option 2 &nbsp;·&nbsp; Typographic</p>
+
+      <!-- Dark navy -->
+      <div class="stage v2 stage-dark">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" role="img" aria-label="TruVs Inc.">
+          <text y="39" font-family="'Playfair Display', Georgia, serif" font-size="42" font-weight="400" letter-spacing="0.12em">
+            <tspan x="0" fill="currentColor">TRU</tspan><tspan fill="#B8975A">V</tspan><tspan fill="currentColor">S</tspan>
+          </text>
+          <line x1="0" y1="47" x2="184" y2="47" stroke="#B8975A" stroke-width="0.75" opacity="0.55"/>
+          <text x="1" y="54" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="0.22em" fill="currentColor" opacity="0.38">PROCESS INTELLIGENCE</text>
+        </svg>
+      </div>
+      <p class="stage-note">Deep navy · #07101C</p>
+
+      <!-- Surface navy -->
+      <div class="stage v2 stage-navy">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" role="img" aria-label="TruVs Inc.">
+          <text y="39" font-family="'Playfair Display', Georgia, serif" font-size="42" font-weight="400" letter-spacing="0.12em">
+            <tspan x="0" fill="currentColor">TRU</tspan><tspan fill="#B8975A">V</tspan><tspan fill="currentColor">S</tspan>
+          </text>
+          <line x1="0" y1="47" x2="184" y2="47" stroke="#B8975A" stroke-width="0.75" opacity="0.55"/>
+          <text x="1" y="54" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="0.22em" fill="currentColor" opacity="0.38">PROCESS INTELLIGENCE</text>
+        </svg>
+      </div>
+      <p class="stage-note">Surface navy · #0C1928</p>
+
+      <!-- Warm off-white -->
+      <div class="stage v2 stage-light">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" style="color:#07101C;" role="img" aria-label="TruVs Inc.">
+          <text y="39" font-family="'Playfair Display', Georgia, serif" font-size="42" font-weight="400" letter-spacing="0.12em">
+            <tspan x="0" fill="currentColor">TRU</tspan><tspan fill="#B8975A">V</tspan><tspan fill="currentColor">S</tspan>
+          </text>
+          <line x1="0" y1="47" x2="184" y2="47" stroke="#B8975A" stroke-width="0.75" opacity="0.55"/>
+          <text x="1" y="54" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="0.22em" fill="currentColor" opacity="0.38">PROCESS INTELLIGENCE</text>
+        </svg>
+      </div>
+      <p class="stage-note">Warm off-white · #F4F1EC</p>
+
+      <!-- Pure white -->
+      <div class="stage v2 stage-white">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" style="color:#07101C;" role="img" aria-label="TruVs Inc.">
+          <text y="39" font-family="'Playfair Display', Georgia, serif" font-size="42" font-weight="400" letter-spacing="0.12em">
+            <tspan x="0" fill="currentColor">TRU</tspan><tspan fill="#B8975A">V</tspan><tspan fill="currentColor">S</tspan>
+          </text>
+          <line x1="0" y1="47" x2="184" y2="47" stroke="#B8975A" stroke-width="0.75" opacity="0.55"/>
+          <text x="1" y="54" font-family="'Outfit', Helvetica, Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="0.22em" fill="currentColor" opacity="0.38">PROCESS INTELLIGENCE</text>
+        </svg>
+      </div>
+      <p class="stage-note">White · #FFFFFF</p>
+    </div>
+
+  </div><!-- /showcase-grid -->
+
+  <!-- DESIGN SPECS -->
+  <section class="spec-section">
+    <p class="spec-label-row">Design specifications</p>
+    <div class="spec-grid">
+      <div>
+        <p class="spec-item-label">Display typeface</p>
+        <p class="spec-item-value">Playfair Display · 400</p>
+      </div>
+      <div>
+        <p class="spec-item-label">Supporting typeface</p>
+        <p class="spec-item-value">Outfit · 300</p>
+      </div>
+      <div>
+        <p class="spec-item-label">Accent (bronze-gold)</p>
+        <p class="spec-item-value">
+          <span class="swatch-row">
+            <span class="swatch" style="background:#B8975A;"></span>
+            #B8975A
+          </span>
+        </p>
+      </div>
+      <div>
+        <p class="spec-item-label">Dark background</p>
+        <p class="spec-item-value">
+          <span class="swatch-row">
+            <span class="swatch" style="background:#07101C;border:1px solid rgba(255,255,255,0.1);"></span>
+            #07101C
+          </span>
+        </p>
+      </div>
+      <div>
+        <p class="spec-item-label">Format</p>
+        <p class="spec-item-value">SVG · scalable</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- USAGE NOTES -->
+  <section class="usage-section">
+    <div class="usage-grid">
+      <div>
+        <p class="usage-heading">Option 1 — Mark + Wordmark</p>
+        <ul class="usage-list">
+          <li>Website header, email signatures, digital presentations</li>
+          <li>Works at small sizes — mark remains legible at 24px height</li>
+          <li>Gold node references Process Mining — the core offering</li>
+          <li>Mark can be used independently as a standalone icon</li>
+        </ul>
+      </div>
+      <div>
+        <p class="usage-heading">Option 2 — Typographic</p>
+        <ul class="usage-list">
+          <li>Proposals, one-pagers, document headers, printed materials</li>
+          <li>Gold V highlights the brand name's distinctive capitalisation</li>
+          <li>Tagline "PROCESS INTELLIGENCE" anchors the offer immediately</li>
+          <li>More formal and institutional — suited to Government and Legal contexts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

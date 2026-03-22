@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56"
+     color="#DDD9D4" role="img" aria-label="TruVs Inc.">
+  <title>TruVs Inc.</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&amp;family=Outfit:wght@300&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- ─── LOGOTYPE: TRUVS with V as gold focal point ─── -->
+  <text y="39"
+        font-family="'Playfair Display', Georgia, 'Times New Roman', serif"
+        font-size="42"
+        font-weight="400"
+        letter-spacing="0.12em">
+    <tspan x="0" fill="currentColor">TRU</tspan><tspan fill="#B8975A">V</tspan><tspan fill="currentColor">S</tspan>
+  </text>
+
+  <!-- Gold rule — structural separator -->
+  <line x1="0" y1="47" x2="184" y2="47"
+        stroke="#B8975A" stroke-width="0.75" opacity="0.55"/>
+
+  <!-- Tagline -->
+  <text x="1" y="54"
+        font-family="'Outfit', 'Helvetica Neue', Arial, sans-serif"
+        font-size="7"
+        font-weight="300"
+        letter-spacing="0.22em"
+        fill="currentColor"
+        opacity="0.38">PROCESS INTELLIGENCE</text>
+
+</svg>
